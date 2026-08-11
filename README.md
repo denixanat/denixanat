@@ -1,4 +1,4 @@
-# Hi, I'm Dení
+# Hi, I'm Dení hello palo
 
 I'm a **Computer Science** and **Intelligent Systems Engineering** student driven by a passion for **cybersecurity, software development, and design** with a special love for **videogames** as both a player and a creator.
 I love tackling real-world challenges through code, from building **AI-driven solutions** to creating **interactive applications**.
